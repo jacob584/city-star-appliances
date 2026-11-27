@@ -306,42 +306,72 @@
           <p class="lead">Dependable diagnosis and repair for the appliances your household relies on every day, backed by customer satisfaction that speaks for itself.</p>
           <div class="hero-actions">
             <div class="handyman" aria-hidden="true"><svg viewBox="0 0 240 180" xmlns="http://www.w3.org/2000/svg">
-              <line x1="14" y1="172" x2="226" y2="172" stroke="#4a7bc0" stroke-width="3" stroke-linecap="round" opacity=".7"/>
-              <rect x="116" y="58" width="110" height="106" rx="8" fill="#f4f8fd" stroke="#9fb6d6" stroke-width="2"/>
+              <defs>
+                <linearGradient id="hmUni" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f86e8"/><stop offset="1" stop-color="#0f4c9a"/></linearGradient>
+                <linearGradient id="hmSkin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6cfa4"/><stop offset="1" stop-color="#d89a64"/></linearGradient>
+                <linearGradient id="hmPants" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3b57"/><stop offset="1" stop-color="#141f33"/></linearGradient>
+                <linearGradient id="hmDish" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d5e2f2"/></linearGradient>
+                <radialGradient id="hmShadow"><stop offset="0" stop-color="#000" stop-opacity=".4"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+              </defs>
+              <ellipse cx="92" cy="170" rx="92" ry="7" fill="url(#hmShadow)"/>
+              <rect x="116" y="58" width="110" height="106" rx="8" fill="url(#hmDish)" stroke="#8fa9cc" stroke-width="2"/>
               <rect x="116" y="58" width="110" height="16" rx="8" fill="#13305a"/>
+              <rect x="116" y="66" width="110" height="8" fill="#13305a"/>
               <circle cx="130" cy="66" r="3" fill="#1e88e5"/><circle cx="144" cy="66" r="3" fill="#1e88e5"/><circle cx="158" cy="66" r="3" fill="#f5b301"/>
-              <rect x="126" y="84" width="90" height="62" rx="6" fill="#0b1f3a"/>
-              <path d="M132 108H210M132 124H210" stroke="#5b7aa6" stroke-width="2" stroke-linecap="round"/>
-              <polygon points="116,146 116,164 94,172 94,154" fill="#cfe3f8" stroke="#1e88e5" stroke-width="2"/>
+              <rect x="122" y="80" width="98" height="70" rx="6" fill="#0b1f3a" stroke="#3b5f8f" stroke-width="1.5"/>
+              <rect x="126" y="84" width="90" height="62" rx="5" fill="#081a33"/>
+              <path d="M132 104H210M132 118H210" stroke="#4a6f9e" stroke-width="2" stroke-linecap="round"/>
+              <rect x="140" y="98" width="10" height="4" rx="2" fill="#9fb6d6"/><rect x="176" y="98" width="10" height="4" rx="2" fill="#9fb6d6"/>
+              <rect x="150" y="112" width="12" height="4" rx="2" fill="#9fb6d6"/><rect x="188" y="112" width="12" height="4" rx="2" fill="#9fb6d6"/>
+              <polygon points="116,146 116,164 94,172 94,154" fill="#e6eef9" stroke="#1e88e5" stroke-width="2"/>
+              <polygon points="118,150 118,158 100,166 100,160" fill="#ffffff" opacity=".6"/>
               <line x1="101" y1="163" x2="109" y2="159" stroke="#1565c0" stroke-width="2" stroke-linecap="round"/>
               <circle class="hm-spark" cx="124" cy="82" r="2" fill="#ffd54f"/>
               <circle class="hm-spark s2" cx="132" cy="92" r="1.6" fill="#ffd54f"/>
               <circle class="hm-spark s3" cx="122" cy="100" r="1.4" fill="#ffd54f"/>
-              <rect x="43" y="116" width="13" height="46" rx="5" fill="#1b2a44"/>
-              <rect x="60" y="116" width="13" height="46" rx="5" fill="#1b2a44"/>
-              <rect x="39" y="158" width="19" height="9" rx="4" fill="#5d4037"/>
-              <rect x="59" y="158" width="19" height="9" rx="4" fill="#5d4037"/>
-              <rect x="26" y="72" width="12" height="36" rx="6" fill="#1e88e5" stroke="#90caf9" stroke-width="1"/>
-              <circle cx="32" cy="111" r="6.5" fill="#f1c27d"/>
-              <rect x="36" y="66" width="42" height="58" rx="12" fill="#1e88e5" stroke="#90caf9" stroke-width="1"/>
-              <rect x="50" y="72" width="14" height="11" rx="2" fill="#1565c0"/>
-              <rect x="33" y="113" width="48" height="8" rx="3" fill="#6d4c2a"/>
-              <rect x="52" y="112" width="9" height="10" rx="2" fill="#f5b301"/>
-              <rect x="37" y="104" width="8" height="10" rx="2" fill="#4a3320"/>
-              <rect x="68" y="104" width="8" height="10" rx="2" fill="#4a3320"/>
-              <rect x="51" y="52" width="10" height="14" fill="#f1c27d"/>
+              <rect x="43" y="116" width="13" height="46" rx="5" fill="url(#hmPants)"/>
+              <rect x="60" y="116" width="13" height="46" rx="5" fill="url(#hmPants)"/>
+              <rect x="39" y="158" width="19" height="9" rx="4" fill="#4e342e"/>
+              <rect x="59" y="158" width="19" height="9" rx="4" fill="#4e342e"/>
+              <rect x="39" y="165" width="19" height="2" rx="1" fill="#211611"/>
+              <rect x="59" y="165" width="19" height="2" rx="1" fill="#211611"/>
+              <rect x="26" y="72" width="12" height="36" rx="6" fill="url(#hmUni)"/>
+              <rect x="25" y="103" width="14" height="4" rx="2" fill="#0a3d7a"/>
+              <circle cx="32" cy="111" r="6.5" fill="url(#hmSkin)"/>
+              <rect x="36" y="66" width="42" height="58" rx="12" fill="url(#hmUni)"/>
+              <path d="M50 66L57 78L64 66Z" fill="#d6e8fb"/>
+              <path d="M57 78V112" stroke="#cfe4ff" stroke-width="1.5" stroke-dasharray="1.5 3"/>
+              <rect x="42" y="78" width="9" height="5" rx="1.5" fill="#f5b301"/>
+              <rect x="48" y="86" width="10" height="8" rx="1.5" fill="none" stroke="#0b4a8f" stroke-width="1"/>
+              <rect x="33" y="113" width="48" height="9" rx="3" fill="#4e3322"/>
+              <rect x="52" y="112" width="9" height="11" rx="2" fill="#c9a227" stroke="#7a5d12" stroke-width="1"/>
+              <rect x="37" y="104" width="9" height="11" rx="2" fill="#3a2719" stroke="#5d4130" stroke-width="1"/>
+              <rect x="41" y="98" width="2.5" height="10" fill="#e53935"/>
+              <rect x="69" y="103" width="9" height="11" rx="2" fill="#3a2719" stroke="#5d4130" stroke-width="1"/>
+              <rect x="71" y="97" width="2" height="8" fill="#b0bec5"/>
+              <rect x="51" y="52" width="10" height="14" fill="url(#hmSkin)"/>
               <g class="hm-head">
-                <circle cx="56" cy="40" r="16" fill="#f1c27d"/>
-                <path d="M39 36Q56 16 73 36Z" fill="#1565c0"/>
-                <rect x="36" y="34" width="34" height="4" rx="2" fill="#0b4a8f"/>
-                <circle cx="50" cy="42" r="2" fill="#1b2533"/><circle cx="62" cy="42" r="2" fill="#1b2533"/>
-                <path d="M50 49Q56 53 62 49" stroke="#1b2533" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+                <ellipse cx="41" cy="42" rx="3" ry="4.5" fill="#e8b585"/>
+                <ellipse cx="71" cy="42" rx="3" ry="4.5" fill="#e8b585"/>
+                <ellipse cx="56" cy="40" rx="14.5" ry="16" fill="url(#hmSkin)"/>
+                <path d="M40 33Q41 18 56 18Q71 18 72 33Z" fill="url(#hmUni)"/>
+                <path d="M38 33Q56 27 74 33L74 36Q56 30 38 36Z" fill="#0b3f7d"/>
+                <polygon points="56,21 57.2,24 60.2,24 57.8,25.8 58.7,28.8 56,27 53.3,28.8 54.2,25.8 51.8,24 54.8,24" fill="#f5b301"/>
+                <path d="M45 36Q49 34 53 36" stroke="#3b2a1e" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+                <path d="M59 36Q63 34 67 36" stroke="#3b2a1e" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+                <ellipse cx="49.5" cy="41" rx="2.2" ry="2.4" fill="#ffffff"/><circle cx="50" cy="41" r="1.5" fill="#2b1b10"/>
+                <ellipse cx="62.5" cy="41" rx="2.2" ry="2.4" fill="#ffffff"/><circle cx="63" cy="41" r="1.5" fill="#2b1b10"/>
+                <path d="M55 42Q53.5 47 56 48Q57.5 47.5 57 47" stroke="#b57442" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+                <circle cx="46" cy="48" r="2.5" fill="#f08a7a" opacity=".3"/><circle cx="66" cy="48" r="2.5" fill="#f08a7a" opacity=".3"/>
+                <path d="M49 52Q56 57 63 52" stroke="#7a3b22" stroke-width="1.6" fill="none" stroke-linecap="round"/>
               </g>
               <g transform="rotate(-70 74 74)"><g class="hm-arm">
-                <rect x="68" y="72" width="12" height="38" rx="6" fill="#1e88e5" stroke="#90caf9" stroke-width="1"/>
-                <circle cx="74" cy="112" r="6.5" fill="#f1c27d"/>
+                <rect x="68" y="72" width="12" height="38" rx="6" fill="url(#hmUni)"/>
+                <rect x="67" y="104" width="14" height="4" rx="2" fill="#0a3d7a"/>
+                <circle cx="74" cy="112" r="6.5" fill="url(#hmSkin)"/>
                 <rect x="72.5" y="118" width="3" height="14" fill="#cfd8dc"/>
                 <rect x="70" y="130" width="8" height="14" rx="4" fill="#e53935"/>
+                <rect x="71.5" y="132" width="1.5" height="8" fill="#ff8a80"/>
               </g></g>
             </svg></div>
             <a class="btn btn-gold" href="tel:+12029759620">
