@@ -215,6 +215,20 @@
     .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
     .reveal.visible { opacity: 1; transform: none; }
 
+    /* Animated handyman */
+    .hero-actions { align-items: flex-end; }
+    .handyman { flex: 0 0 auto; margin-bottom: 4px; }
+    .handyman svg { width: 170px; height: auto; overflow: visible; display: block; }
+    .hm-arm { transform-box: view-box; transform-origin: 74px 74px; animation: hm-turn 1.1s ease-in-out infinite alternate; }
+    .hm-head { transform-box: view-box; transform-origin: 56px 52px; animation: hm-look 4s ease-in-out infinite; }
+    .hm-spark { transform-box: fill-box; transform-origin: center; animation: hm-spark 1.1s ease-in-out infinite; }
+    .hm-spark.s2 { animation-delay: .35s; }
+    .hm-spark.s3 { animation-delay: .7s; }
+    @keyframes hm-turn { from { transform: rotate(-8deg); } to { transform: rotate(10deg); } }
+    @keyframes hm-look { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(6deg); } }
+    @keyframes hm-spark { 0%, 100% { opacity: 0; transform: scale(.4); } 50% { opacity: 1; transform: scale(1.3); } }
+    @media (max-width: 600px) { .handyman svg { width: 130px; } }
+
     /* Responsive */
     @media (max-width: 1080px) {
       .service-grid { grid-template-columns: repeat(2, 1fr); }
@@ -291,6 +305,45 @@
           <h1>Reliable Appliance Repair You Can Count On</h1>
           <p class="lead">Dependable diagnosis and repair for the appliances your household relies on every day, backed by customer satisfaction that speaks for itself.</p>
           <div class="hero-actions">
+            <div class="handyman" aria-hidden="true"><svg viewBox="0 0 240 180" xmlns="http://www.w3.org/2000/svg">
+              <line x1="14" y1="172" x2="226" y2="172" stroke="#4a7bc0" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+              <rect x="116" y="58" width="110" height="106" rx="8" fill="#f4f8fd" stroke="#9fb6d6" stroke-width="2"/>
+              <rect x="116" y="58" width="110" height="16" rx="8" fill="#13305a"/>
+              <circle cx="130" cy="66" r="3" fill="#1e88e5"/><circle cx="144" cy="66" r="3" fill="#1e88e5"/><circle cx="158" cy="66" r="3" fill="#f5b301"/>
+              <rect x="126" y="84" width="90" height="62" rx="6" fill="#0b1f3a"/>
+              <path d="M132 108H210M132 124H210" stroke="#5b7aa6" stroke-width="2" stroke-linecap="round"/>
+              <polygon points="116,146 116,164 94,172 94,154" fill="#cfe3f8" stroke="#1e88e5" stroke-width="2"/>
+              <line x1="101" y1="163" x2="109" y2="159" stroke="#1565c0" stroke-width="2" stroke-linecap="round"/>
+              <circle class="hm-spark" cx="124" cy="82" r="2" fill="#ffd54f"/>
+              <circle class="hm-spark s2" cx="132" cy="92" r="1.6" fill="#ffd54f"/>
+              <circle class="hm-spark s3" cx="122" cy="100" r="1.4" fill="#ffd54f"/>
+              <rect x="43" y="116" width="13" height="46" rx="5" fill="#1b2a44"/>
+              <rect x="60" y="116" width="13" height="46" rx="5" fill="#1b2a44"/>
+              <rect x="39" y="158" width="19" height="9" rx="4" fill="#5d4037"/>
+              <rect x="59" y="158" width="19" height="9" rx="4" fill="#5d4037"/>
+              <rect x="26" y="72" width="12" height="36" rx="6" fill="#1e88e5" stroke="#90caf9" stroke-width="1"/>
+              <circle cx="32" cy="111" r="6.5" fill="#f1c27d"/>
+              <rect x="36" y="66" width="42" height="58" rx="12" fill="#1e88e5" stroke="#90caf9" stroke-width="1"/>
+              <rect x="50" y="72" width="14" height="11" rx="2" fill="#1565c0"/>
+              <rect x="33" y="113" width="48" height="8" rx="3" fill="#6d4c2a"/>
+              <rect x="52" y="112" width="9" height="10" rx="2" fill="#f5b301"/>
+              <rect x="37" y="104" width="8" height="10" rx="2" fill="#4a3320"/>
+              <rect x="68" y="104" width="8" height="10" rx="2" fill="#4a3320"/>
+              <rect x="51" y="52" width="10" height="14" fill="#f1c27d"/>
+              <g class="hm-head">
+                <circle cx="56" cy="40" r="16" fill="#f1c27d"/>
+                <path d="M39 36Q56 16 73 36Z" fill="#1565c0"/>
+                <rect x="36" y="34" width="34" height="4" rx="2" fill="#0b4a8f"/>
+                <circle cx="50" cy="42" r="2" fill="#1b2533"/><circle cx="62" cy="42" r="2" fill="#1b2533"/>
+                <path d="M50 49Q56 53 62 49" stroke="#1b2533" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+              </g>
+              <g transform="rotate(-70 74 74)"><g class="hm-arm">
+                <rect x="68" y="72" width="12" height="38" rx="6" fill="#1e88e5" stroke="#90caf9" stroke-width="1"/>
+                <circle cx="74" cy="112" r="6.5" fill="#f1c27d"/>
+                <rect x="72.5" y="118" width="3" height="14" fill="#cfd8dc"/>
+                <rect x="70" y="130" width="8" height="14" rx="4" fill="#e53935"/>
+              </g></g>
+            </svg></div>
             <a class="btn btn-gold" href="tel:+12029759620">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>
               Call Now
